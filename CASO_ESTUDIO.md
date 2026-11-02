@@ -1,6 +1,6 @@
 # AI Support Triage
 
-Proyecto personal de una API que analiza solicitudes de soporte con un modelo de lenguaje, conserva los resultados y permite consultar el historial.
+Proyecto de una API que analiza solicitudes de soporte con un modelo de lenguaje, conserva los resultados y permite consultar el historial.
 
 ## Problema y solución
 
